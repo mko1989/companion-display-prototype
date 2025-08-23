@@ -1,0 +1,1 @@
+{"version":3,"file":"Thread.js","sourceRoot":"","sources":["../../lib/Graphics/Thread.ts"],"names":[],"mappings":"AAAA;;;;;;;;;GASG;AAEH,OAAO,EAAE,gBAAgB,EAAE,MAAM,eAAe,CAAA;AAChD,OAAO,UAAU,MAAM,YAAY,CAAA;AAEnC,UAAU,CAAC,MAAM,CAAC;IACjB,eAAe,EAAE,gBAAgB,CAAC,wBAAwB,CAAC,IAAI,CAAC,gBAAgB,CAAC;CACjF,CAAC,CAAA"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"CompanionVariables.d.ts","sourceRoot":"","sources":["../../../lib/Expression/Plugins/CompanionVariables.ts"],"names":[],"mappings":"AAAA,OAAO,IAAI,MAAM,MAAM,CAAA;AAEvB,MAAM,WAAW,2BAA4B,SAAQ,IAAI,CAAC,UAAU;IACnE,IAAI,EAAE,mBAAmB,CAAA;IACzB,IAAI,EAAE,MAAM,CAAA;CACZ;AAED,eAAO,MAAM,wBAAwB,EAAE,IAAI,CAAC,OAuBpC,CAAA"}

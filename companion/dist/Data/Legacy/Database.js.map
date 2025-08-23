@@ -1,0 +1,1 @@
+{"version":3,"file":"Database.js","sourceRoot":"","sources":["../../../lib/Data/Legacy/Database.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,mBAAmB,EAAE,MAAM,gBAAgB,CAAA;AAEpD;;;;;;;;;;;;;;GAcG;AACH,MAAM,OAAO,kBAAmB,SAAQ,mBAAmB;IAC1D;;OAEG;IACH,YAAY,SAAiB;QAC5B,KAAK,CAAC,SAAS,EAAE,IAAI,EAAE,sBAAsB,CAAC,CAAA;QAE9C,IAAI,CAAC,QAAQ,EAAE,CAAA;IAChB,CAAC;CACD"}

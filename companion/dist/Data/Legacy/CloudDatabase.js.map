@@ -1,0 +1,1 @@
+{"version":3,"file":"CloudDatabase.js","sourceRoot":"","sources":["../../../lib/Data/Legacy/CloudDatabase.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,mBAAmB,EAAE,MAAM,gBAAgB,CAAA;AAEpD;;;;;;;;;;;;;;GAcG;AACH,MAAM,OAAO,uBAAwB,SAAQ,mBAAmB;IAC/D;;OAEG;IACH,YAAY,SAAiB;QAC5B,KAAK,CAAC,SAAS,EAAE,OAAO,EAAE,2BAA2B,CAAC,CAAA;QAEtD,IAAI,CAAC,QAAQ,EAAE,CAAA;IAChB,CAAC;CACD"}

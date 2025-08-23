@@ -1,0 +1,8 @@
+export interface CollectionBase<T> {
+    id: string;
+    label: string;
+    sortOrder: number;
+    children: CollectionBase<T>[];
+    metaData: T;
+}
+//# sourceMappingURL=Collections.d.ts.map

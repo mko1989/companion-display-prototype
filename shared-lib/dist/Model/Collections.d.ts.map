@@ -1,0 +1,1 @@
+{"version":3,"file":"Collections.d.ts","sourceRoot":"","sources":["../../lib/Model/Collections.ts"],"names":[],"mappings":"AAAA,MAAM,WAAW,cAAc,CAAC,CAAC;IAChC,EAAE,EAAE,MAAM,CAAA;IACV,KAAK,EAAE,MAAM,CAAA;IACb,SAAS,EAAE,MAAM,CAAA;IACjB,QAAQ,EAAE,cAAc,CAAC,CAAC,CAAC,EAAE,CAAA;IAC7B,QAAQ,EAAE,CAAC,CAAA;CACX"}

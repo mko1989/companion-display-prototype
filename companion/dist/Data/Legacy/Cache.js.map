@@ -1,0 +1,1 @@
+{"version":3,"file":"Cache.js","sourceRoot":"","sources":["../../../lib/Data/Legacy/Cache.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,mBAAmB,EAAE,MAAM,gBAAgB,CAAA;AAEpD;;;;;;;;;;;;;;GAcG;AACH,MAAM,OAAO,eAAgB,SAAQ,mBAAmB;IACvD;;OAEG;IACH,YAAY,SAAiB;QAC5B,KAAK,CAAC,SAAS,EAAE,WAAW,EAAE,mBAAmB,CAAC,CAAA;QAElD,IAAI,CAAC,QAAQ,EAAE,CAAA;IAChB,CAAC;CACD"}
